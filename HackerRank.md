@@ -1,1 +1,0 @@
-Few questions from hackerrank. Practising C++.
